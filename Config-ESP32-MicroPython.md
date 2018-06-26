@@ -5,11 +5,13 @@ Para poder comunicarnos con la tarjeta necesitaremos el driver del conversor ser
 
 Para verificar que estamos reconociendo la tarjeta en la terminal ejecutamos:
 
-`ls /dev/tty.*`
+`ls /dev/tty*`
 
 Deberíamos ver una salida similar a esta:
 
-`/dev/tty.usbserial-DN02MUW0`
+MacOs: `/dev/tty.usbserial-DN02MUW0`
+
+Linux: `ttyUSB0`
 
 ## Herramientas
 Para continuar es necesario tener instalado las siguientes herramientas:
@@ -21,13 +23,17 @@ Para continuar es necesario tener instalado las siguientes herramientas:
 Para la instalación ejecutamos el siguiente comando:
 `pip3 install esptool`
 
+* Para más información puedes visitar este [repositorio](https://github.com/espressif/esptool)
+
 ## Instalación Adafruit-ampy
 Para la instalación ejecutamos el siguiente comando:
 `pip3 install adafruit-ampy`
 
+* Para más información puedes visitar este [repositorio](https://github.com/adafruit/ampy)
+
 ## Configuración del firmware de MicroPython
 ###  Eliminar el firmware por defecto
-Antes de instalar el firmware de MicroPython, es necesario eliminar el que ya viene por defecto. Para esto vamos a hacer uso de la herramienta esptool. Ejecutamos el siguiente comando en la terminal:
+Antes de instalar el firmware de MicroPython, es necesario eliminar el firmware que ya viene por defecto. Para esto, vamos a hacer uso de la herramienta esptool. Ejecutamos el siguiente comando en la terminal:
 
 `esptool.py --chip esp32 erase_flash` 
 

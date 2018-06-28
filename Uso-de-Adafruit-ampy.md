@@ -1,5 +1,7 @@
 En esta pagina se explica el uso de ampy, para el uso de las tarjetas que utilizan el ESP32.
 
+* Si esta usando la tarjeta Spurkfun ESP32 Thing, debes de cargar primero el firmware de MicroPython. Para ello visita [esta](https://github.com/Fabeltranm/esp32-sigfox/wiki/Config-ESP32-MicroPython) pagina.
+
 # Instalación Adafruit-ampy
 Para la instalación ejecutamos el siguiente comando:
 `pip3 install adafruit-ampy`

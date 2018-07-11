@@ -1,0 +1,13 @@
+# Setup
+## "Cambio a firmware de MicroPython para la tarjeta Sparkfun ESP32 Thing":https://github.com/Fabeltranm/esp32-sigfox/wiki/1.1.-Cambio-a-firmware-de-MicroPython-para-la-tarjeta-Sparkfun-ESP32-Thing
+## "Uso de Adafruit ampy":https://github.com/Fabeltranm/esp32-sigfox/wiki/1.2.-Uso-de-Adafruit-ampy
+# GPIO
+## "Sintaxis":https://github.com/Fabeltranm/esp32-sigfox/wiki/2.1.-GPIO
+## "Ejemplos":https://github.com/Fabeltranm/esp32-sigfox/wiki/2.1.1-Ejemplos
+# UART
+# Touch pad
+# PWM
+# I2C
+# SPI
+# Network
+# Bluetooth

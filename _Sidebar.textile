@@ -5,7 +5,7 @@
 ## "Sintaxis":https://github.com/Fabeltranm/esp32-sigfox/wiki/2.1.-GPIO
 ## "Ejemplos":https://github.com/Fabeltranm/esp32-sigfox/wiki/2.1.1-Ejemplos
 # UART
-##"Sintaxis":https://github.com/Fabeltranm/esp32-sigfox/wiki/3.1-UART
+## "Sintaxis":https://github.com/Fabeltranm/esp32-sigfox/wiki/3.1-UART
 # Touch pad
 # PWM
 # I2C

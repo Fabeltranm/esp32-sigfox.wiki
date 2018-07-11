@@ -4,8 +4,9 @@ Contenido
 
 1. Setup
 
-*Flash Sparkfun ESP32 Thing
-*Uso de Adafruit ampy
+* Flash Sparkfun ESP32 Thing
+
+* Uso de Adafruit ampy
 
 2. GPIO
 3. UART

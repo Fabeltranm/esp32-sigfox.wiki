@@ -12,3 +12,5 @@
 # SPI
 # Network
 # Bluetooth
+# librerias
+## "RFID":https://github.com/Fabeltranm/esp32-sigfox/wiki/RFID

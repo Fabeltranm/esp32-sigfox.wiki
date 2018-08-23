@@ -11,6 +11,7 @@
 # PWM
 # I2C
 # SPI
+## "Sintaxis":https://github.com/Fabeltranm/esp32-sigfox/wiki/7.-SPI
 # Network
 # Bluetooth
 # Librerías
